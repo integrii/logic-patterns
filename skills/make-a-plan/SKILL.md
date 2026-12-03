@@ -9,7 +9,7 @@ Create an active `development-patterns:plan-checklists` plan that gives an imple
 
 The plan ends with the code written, focused tests passing, and the implementation reviewed against its acceptance conditions. Rollout, shipping, release, deployment, publishing, and distribution belong to the later software pipeline. Do not include their procedures, checklist items, or gates in the implementation plan, including when project guidance describes them.
 
-For PersonaStack, create the active checklist in the workspace root at `.plans/in-progress/<repo>/YYYY-MM-DD/<PLANNAME>.md`. Use the GitHub repository name, or `agent-root` for workspace-wide work. Follow `development-patterns:plan-checklists`, root `AGENTS.md`, and `.plans/README.md` for lifecycle and archival. Completed plans belong at `.plans/completed/<repo>/YYYY-MM-DD/<PLANNAME>.md`.
+Store the active checklist where the repository `AGENTS.md` says, or in the default location `development-patterns:plan-checklists` names when the repository says nothing. Follow `development-patterns:plan-checklists` for lifecycle and archival.
 
 Load applicable project guidance and only the authority needed for the change. Use `logic-patterns:1-3-1` and `development-patterns:centralized-fix-selection` only when a real design choice exists. Do not manufacture alternatives for a straightforward extension of an existing path.
 
