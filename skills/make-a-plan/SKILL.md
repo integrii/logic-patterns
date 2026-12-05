@@ -66,6 +66,8 @@ When a plan requests independent review, define phases so the reviewer can
 judge that complete feature without being asked to critique unfinished later
 work.
 
+When the user specifies desired functionality, add an implementation checklist item that names the relevant `SPEC.md` files and states which user-specified behavior to record in each. Schedule those edits in the phase that implements the behavior. Follow `development-patterns:spec-driven-development` when making the edits.
+
 For each phase, specify:
 
 - Journey and acceptance condition.
@@ -87,7 +89,7 @@ Persist only the converged plan:
 - Non-goals and defer list.
 - Ordered journey/resource-family phases.
 - Focused validation and acceptance evidence.
-- Completion criteria: required code and tests are written, focused checks pass, and implementation review findings are resolved.
+- Completion criteria: the relevant `SPEC.md` files record the user-specified functionality, required code and tests are written, focused checks pass, and implementation review findings are resolved.
 - Material blockers or risks.
 
 Keep later pipeline work outside the plan. Do not turn deployment or distribution into implementation acceptance criteria, or add shipping commands as validation steps.
